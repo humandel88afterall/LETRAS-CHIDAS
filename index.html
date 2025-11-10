@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Letras Chidas - Fancy Fonts Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              'primary': {
+                'light': '#6366F1', // indigo-500
+                'dark': '#818CF8'  // indigo-400
+              },
+              'secondary': {
+                'light': '#EC4899', // pink-500
+                'dark': '#F472B6'  // pink-400
+              },
+              'background': {
+                'light': '#F3F4F6', // gray-100
+                'dark': '#111827'  // gray-900
+              },
+              'surface': {
+                'light': '#FFFFFF', // white
+                'dark': '#1F2937'  // gray-800
+              },
+              'text-primary': {
+                'light': '#1F2937', // gray-800
+                'dark': '#F9FAFB'  // gray-50
+              },
+              'text-secondary': {
+                'light': '#6B7280', // gray-500
+                'dark': '#9CA3AF'  // gray-400
+              },
+            }
+          }
+        }
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-background-light dark:bg-background-dark">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
